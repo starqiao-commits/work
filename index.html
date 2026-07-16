@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>乔国文律师 | Guowen Qiao, Partner Attorney</title>
+<meta name="description" content="乔国文律师 — 中美双证律师，上海申浩（北京）律师事务所合伙人，深耕跨境投资并购、私募股权基金、商事诉讼仲裁与跨境合规领域。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+:root {
+  --navy: #1a2332;
+  --navy-light: #243447;
+  --navy-dark: #121a26;
+  --gold: #c5a572;
+  --gold-light: #d4bc8e;
+  --gold-dark: #a8895a;
+  --cream: #f8f6f1;
+  --gray: #6b7280;
+  --gray-light: #e5e7eb;
+  --white: #ffffff;
+  --text: #2d3748;
+  --text-light: #f0eee9;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; font-size: 16px; }
+
+body {
+  font-family: 'Noto Sans SC', 'Inter', sans-serif;
+  color: var(--text);
+  background: var(--cream);
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Noto Serif SC', 'Cormorant Garamond', serif;
+  font-weight: 700;
+}
+
+a { text-decoration: none; color: inherit; }
+
+.container { max-width: 1200px; margin: 0 auto; padding: 0 2rem; }
+
+/* ===== Navigation ===== */
+nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+  background: rgba(26, 35, 50, 0.95);
+  backdrop-filter: blur(10px);
+  padding: 0.8rem 0;
+  transition: all 0.3s ease;
+  border-bottom: 1px solid rgba(197, 165, 114, 0.2);
+}
+nav .container { display: flex; justify-content: space-between; align-items: center; }
+nav .logo { font-family: 'Noto Serif SC', serif; font-size: 1.3rem; font-weight: 700; color: var(--gold); letter-spacing: 1px; }
+nav .logo span { color: var(--text-light); font-weight: 400; font-size: 0.85rem; margin-left: 0.5rem; }
+nav ul { display: flex; gap: 2rem; list-style: none; }
+nav ul li a { color: var(--text-light); font-size: 0.9rem; font-weight: 400; transition: color 0.3s; position: relative; }
+nav ul li a:hover { color: var(--gold); }
+nav ul li a::after { content: ''; position: absolute; bottom: -4px; left: 0; width: 0; height: 2px; background: var(--gold); transition: width 0.3s; }
+nav ul li a:hover::after { width: 100%; }
+nav .menu-toggle { display: none; color: var(--text-light); font-size: 1.5rem; cursor: pointer; }
+
+@media (max-width: 768px) {
+  nav ul { display: none; position: absolute; top: 100%; left: 0; right: 0; background: var(--navy); flex-direction: column; padding: 1rem 2rem; gap: 1rem; }
+  nav ul.active { display: flex; }
+  nav .menu-toggle { display: block; }
+}
+
+/* ===== Hero ===== */
+.hero {
+  min-height: 100vh; display: flex; align-items: center;
+  background: linear-gradient(135deg, var(--navy-dark) 0%, var(--navy) 50%, var(--navy-light) 100%);
+  position: relative; overflow: hidden;
+  padding-top: 70px;
+}
+.hero::before {
+  content: ''; position: absolute; top: 0; left: 0; right: 0; bottom: 0;
+  background: radial-gradient(circle at 80% 20%, rgba(197,165,114,0.08) 0%, transparent 50%),
+              radial-gradient(circle at 20% 80%, rgba(197,165,114,0.05) 0%, transparent 50%);
+}
+.hero .container { position: relative; z-index: 1; display: flex; align-items: center; gap: 4rem; flex-wrap: wrap; }
+.hero-text { flex: 1; min-width: 300px; }
+.hero-text .subtitle { color: var(--gold); font-size: 0.95rem; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 1rem; font-weight: 500; }
+.hero-text h1 { font-size: 3.5rem; color: var(--white); line-height: 1.2; margin-bottom: 0.5rem; }
+.hero-text h1 .en { display: block; font-family: 'Cormorant Garamond', serif; font-size: 1.6rem; color: var(--gold-light); font-weight: 400; font-style: italic; margin-top: 0.3rem; }
+.hero-text .title { font-size: 1.15rem; color: var(--text-light); margin-bottom: 1.5rem; opacity: 0.85; }
+.hero-text .title .firm { color: var(--gold); }
+.hero-text .intro { color: var(--text-light); opacity: 0.75; font-size: 0.95rem; max-width: 540px; margin-bottom: 2rem; line-height: 1.8; }
+.hero-stats { display: flex; gap: 2.5rem; margin-bottom: 2rem; flex-wrap: wrap; }
+.hero-stat .num { font-family: 'Cormorant Garamond', serif; font-size: 2.8rem; color: var(--gold); font-weight: 700; line-height: 1; }
+.hero-stat .label { font-size: 0.8rem; color: var(--text-light); opacity: 0.6; margin-top: 0.3rem; }
+.hero-buttons { display: flex; gap: 1rem; flex-wrap: wrap; }
+.btn { padding: 0.85rem 2rem; font-size: 0.9rem; font-weight: 500; border-radius: 2px; transition: all 0.3s; cursor: pointer; border: none; font-family: inherit; }
+.btn-primary { background: var(--gold); color: var(--navy-dark); }
+.btn-primary:hover { background: var(--gold-light); transform: translateY(-2px); box-shadow: 0 6px 20px rgba(197,165,114,0.3); }
+.btn-outline { background: transparent; color: var(--text-light); border: 1px solid rgba(255,255,255,0.3); }
+.btn-outline:hover { border-color: var(--gold); color: var(--gold); }
+
+.hero-visual { flex: 0 0 320px; display: flex; justify-content: center; }
+.hero-badge {
+  width: 300px; height: 300px; border-radius: 50%;
+  background: linear-gradient(135deg, rgba(197,165,114,0.15), rgba(197,165,114,0.05));
+  border: 2px solid rgba(197,165,114,0.3);
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  text-align: center; position: relative;
+}
+.hero-badge::before {
+  content: ''; position: absolute; inset: 15px; border-radius: 50%;
+  border: 1px solid rgba(197,165,114,0.15);
+}
+.hero-badge .icon { font-size: 3rem; color: var(--gold); margin-bottom: 1rem; }
+.hero-badge .text { font-family: 'Noto Serif SC', serif; color: var(--text-light); font-size: 1.1rem; }
+.hero-badge .text .small { font-size: 0.8rem; opacity: 0.6; display: block; margin-top: 0.3rem; }
+
+@media (max-width: 768px) {
+  .hero-text h1 { font-size: 2.2rem; }
+  .hero-visual { flex: 1 1 100%; }
+  .hero-badge { width: 220px; height: 220px; }
+  .hero-stats { gap: 1.5rem; }
+  .hero-stat .num { font-size: 2rem; }
+}
+
+/* ===== Section Common ===== */
+section { padding: 5rem 0; }
+.section-header { text-align: center; margin-bottom: 3rem; }
+.section-header .label { color: var(--gold-dark); font-size: 0.85rem; letter-spacing: 3px; text-transform: uppercase; font-weight: 500; margin-bottom: 0.5rem; }
+.section-header h2 { font-size: 2.2rem; color: var(--navy); margin-bottom: 0.5rem; }
+.section-header h2 .en { display: block; font-family: 'Cormorant Garamond', serif; font-size: 1.1rem; color: var(--gray); font-weight: 400; font-style: italic; margin-top: 0.2rem; }
+.section-header .divider { width: 60px; height: 3px; background: var(--gold); margin: 1rem auto 0; }
+
+/* ===== About ===== */
+#about { background: var(--white); }
+.about-content { display: flex; gap: 3rem; align-items: flex-start; flex-wrap: wrap; }
+.about-text { flex: 1; min-width: 300px; }
+.about-text p { color: var(--text); font-size: 1rem; line-height: 1.9; margin-bottom: 1rem; }
+.about-text p.lead { font-size: 1.1rem; color: var(--navy); font-weight: 500; }
+.about-highlights { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; margin-top: 1.5rem; }
+.highlight-item { display: flex; align-items: center; gap: 0.8rem; padding: 0.8rem 1rem; background: var(--cream); border-left: 3px solid var(--gold); border-radius: 0 4px 4px 0; }
+.highlight-item i { color: var(--gold); font-size: 1.1rem; }
+.highlight-item span { font-size: 0.9rem; color: var(--text); }
+
+@media (max-width: 768px) {
+  .about-highlights { grid-template-columns: 1fr; }
+}
+
+/* ===== Practice Areas ===== */
+#practice { background: var(--cream); }
+.practice-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem; }
+.practice-card {
+  background: var(--white); padding: 2rem; border-radius: 4px;
+  border-top: 3px solid transparent;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.04);
+}
+.practice-card:hover { border-top-color: var(--gold); transform: translateY(-4px); box-shadow: 0 8px 30px rgba(0,0,0,0.08); }
+.practice-card .icon { width: 50px; height: 50px; border-radius: 50%; background: var(--navy); display: flex; align-items: center; justify-content: center; margin-bottom: 1.2rem; }
+.practice-card .icon i { color: var(--gold); font-size: 1.3rem; }
+.practice-card h3 { font-size: 1.15rem; color: var(--navy); margin-bottom: 0.3rem; }
+.practice-card h3 .en { display: block; font-family: 'Cormorant Garamond', serif; font-size: 0.85rem; color: var(--gray); font-weight: 400; font-style: italic; }
+.practice-card p { font-size: 0.88rem; color: var(--gray); line-height: 1.7; margin-top: 0.8rem; }
+.practice-card ul { list-style: none; margin-top: 0.8rem; }
+.practice-card ul li { font-size: 0.82rem; color: var(--gray); padding: 0.2rem 0; padding-left: 1rem; position: relative; }
+.practice-card ul li::before { content: '—'; position: absolute; left: 0; color: var(--gold); }
+
+/* ===== Experience Timeline ===== */
+#experience { background: var(--white); }
+.timeline { max-width: 800px; margin: 0 auto; position: relative; }
+.timeline::before { content: ''; position: absolute; left: 30px; top: 0; bottom: 0; width: 2px; background: var(--gray-light); }
+.timeline-item { position: relative; padding-left: 80px; margin-bottom: 2.5rem; }
+.timeline-item:last-child { margin-bottom: 0; }
+.timeline-item .dot { position: absolute; left: 21px; top: 5px; width: 20px; height: 20px; border-radius: 50%; background: var(--gold); border: 4px solid var(--white); box-shadow: 0 0 0 2px var(--gold); }
+.timeline-item .date { font-size: 0.85rem; color: var(--gold-dark); font-weight: 600; margin-bottom: 0.3rem; }
+.timeline-item h3 { font-size: 1.1rem; color: var(--navy); }
+.timeline-item h3 .en { display: block; font-family: 'Cormorant Garamond', serif; font-size: 0.85rem; color: var(--gray); font-weight: 400; font-style: italic; margin-top: 0.2rem; }
+.timeline-item .role { font-size: 0.9rem; color: var(--text); margin-top: 0.3rem; font-weight: 500; }
+
+/* ===== Representative Matters ===== */
+#matters { background: var(--navy); color: var(--text-light); }
+#matters .section-header h2 { color: var(--white); }
+#matters .section-header h2 .en { color: rgba(255,255,255,0.5); }
+#matters .section-header .label { color: var(--gold); }
+
+.matter-tabs { display: flex; justify-content: center; gap: 0.5rem; margin-bottom: 2rem; flex-wrap: wrap; }
+.matter-tab { padding: 0.6rem 1.3rem; font-size: 0.85rem; background: rgba(255,255,255,0.05); color: var(--text-light); border: 1px solid rgba(255,255,255,0.1); border-radius: 2px; cursor: pointer; transition: all 0.3s; font-family: inherit; }
+.matter-tab:hover, .matter-tab.active { background: var(--gold); color: var(--navy-dark); border-color: var(--gold); }
+
+.matter-panel { display: none; max-width: 900px; margin: 0 auto; }
+.matter-panel.active { display: block; animation: fadeIn 0.5s ease; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+
+.matter-item { background: rgba(255,255,255,0.04); border-left: 2px solid var(--gold); padding: 1.2rem 1.5rem; margin-bottom: 1rem; border-radius: 0 4px 4px 0; transition: background 0.3s; }
+.matter-item:hover { background: rgba(255,255,255,0.07); }
+.matter-item .zh { font-size: 0.92rem; color: var(--text-light); line-height: 1.7; }
+.matter-item .en { font-size: 0.82rem; color: rgba(255,255,255,0.5); line-height: 1.6; margin-top: 0.5rem; font-style: italic; font-family: 'Cormorant Garamond', serif; }
+.matter-item .tag { display: inline-block; font-size: 0.7rem; color: var(--gold); border: 1px solid rgba(197,165,114,0.4); padding: 0.1rem 0.6rem; border-radius: 2px; margin-bottom: 0.5rem; }
+
+/* ===== Qualifications ===== */
+#qualifications { background: var(--cream); }
+.qual-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; }
+.qual-card { background: var(--white); padding: 1.5rem; border-radius: 4px; display: flex; gap: 1rem; align-items: flex-start; box-shadow: 0 2px 10px rgba(0,0,0,0.04); transition: transform 0.3s; }
+.qual-card:hover { transform: translateY(-3px); }
+.qual-card .icon { flex: 0 0 40px; width: 40px; height: 40px; border-radius: 50%; background: var(--navy); display: flex; align-items: center; justify-content: center; }
+.qual-card .icon i { color: var(--gold); font-size: 1rem; }
+.qual-card .info h4 { font-size: 0.95rem; color: var(--navy); margin-bottom: 0.2rem; }
+.qual-card .info p { font-size: 0.82rem; color: var(--gray); font-family: 'Cormorant Garamond', serif; font-style: italic; }
+
+/* Education */
+.education-section { margin-top: 2rem; }
+.education-card { background: var(--white); padding: 1.5rem 2rem; border-radius: 4px; border-left: 4px solid var(--gold); box-shadow: 0 2px 10px rgba(0,0,0,0.04); }
+.education-card h4 { font-size: 1.05rem; color: var(--navy); margin-bottom: 0.3rem; }
+.education-card p { font-size: 0.88rem; color: var(--gray); }
+
+/* Publications */
+.pub-section { margin-top: 2rem; }
+.pub-item { background: var(--white); padding: 1.2rem 1.5rem; border-radius: 4px; margin-bottom: 0.8rem; display: flex; gap: 1rem; align-items: flex-start; box-shadow: 0 2px 8px rgba(0,0,0,0.03); }
+.pub-item i { color: var(--gold); font-size: 1.2rem; margin-top: 0.2rem; }
+.pub-item .text { font-size: 0.9rem; color: var(--text); }
+.pub-item .text .en { display: block; font-size: 0.8rem; color: var(--gray); font-style: italic; font-family: 'Cormorant Garamond', serif; margin-top: 0.2rem; }
+
+/* ===== Contact ===== */
+#contact { background: var(--navy-dark); color: var(--text-light); padding: 4rem 0; }
+.contact-wrap { display: flex; gap: 3rem; align-items: center; flex-wrap: wrap; }
+.contact-info { flex: 1; min-width: 300px; }
+.contact-info h2 { font-size: 1.8rem; color: var(--white); margin-bottom: 0.5rem; }
+.contact-info h2 .en { display: block; font-family: 'Cormorant Garamond', serif; font-size: 1rem; color: var(--gold); font-weight: 400; font-style: italic; }
+.contact-info p { font-size: 0.92rem; opacity: 0.7; margin-bottom: 1.5rem; }
+.contact-items { display: flex; flex-direction: column; gap: 0.8rem; }
+.contact-item { display: flex; align-items: center; gap: 1rem; }
+.contact-item .icon { width: 40px; height: 40px; border-radius: 50%; background: rgba(197,165,114,0.15); display: flex; align-items: center; justify-content: center; flex: 0 0 40px; }
+.contact-item .icon i { color: var(--gold); }
+.contact-item .detail .label { font-size: 0.75rem; opacity: 0.5; }
+.contact-item .detail .value { font-size: 0.95rem; color: var(--text-light); }
+.contact-item .detail a { color: var(--gold); transition: color 0.3s; }
+.contact-item .detail a:hover { color: var(--gold-light); }
+
+.contact-cta { flex: 0 0 300px; text-align: center; background: rgba(255,255,255,0.05); padding: 2rem; border-radius: 4px; border: 1px solid rgba(197,165,114,0.2); }
+.contact-cta h3 { color: var(--gold); font-size: 1.2rem; margin-bottom: 0.5rem; }
+.contact-cta p { font-size: 0.85rem; opacity: 0.6; margin-bottom: 1.5rem; }
+.contact-cta .btn-primary { width: 100%; }
+
+/* ===== Footer ===== */
+footer { background: var(--navy-dark); color: rgba(255,255,255,0.4); text-align: center; padding: 1.5rem 0; font-size: 0.82rem; border-top: 1px solid rgba(255,255,255,0.05); }
+footer a { color: var(--gold); }
+
+/* ===== Scroll Animation ===== */
+.fade-up { opacity: 0; transform: translateY(30px); transition: all 0.6s ease; }
+.fade-up.visible { opacity: 1; transform: translateY(0); }
+</style>
+</head>
+<body>
+
+<!-- ===== Navigation ===== -->
+<nav>
+  <div class="container">
+    <div class="logo">乔国文律师 <span>Guowen Qiao</span></div>
+    <ul id="navMenu">
+      <li><a href="#about">简介 About</a></li>
+      <li><a href="#practice">领域 Practice</a></li>
+      <li><a href="#experience">经历 Experience</a></li>
+      <li><a href="#matters">案例 Matters</a></li>
+      <li><a href="#qualifications">资质 Credentials</a></li>
+      <li><a href="#contact">联系 Contact</a></li>
+    </ul>
+    <div class="menu-toggle" onclick="document.getElementById('navMenu').classList.toggle('active')"><i class="fas fa-bars"></i></div>
+  </div>
+</nav>
+
+<!-- ===== Hero ===== -->
+<section class="hero" id="home">
+  <div class="container">
+    <div class="hero-text">
+      <div class="subtitle">Cross-border Legal Expert · 中美双证律师</div>
+      <h1>乔国文
+        <span class="en">Guowen (Alisa) Qiao, Partner</span>
+      </h1>
+      <div class="title">合伙人 · <span class="firm">上海申浩（北京）律师事务所</span><br>Sunhold Law Firm (Beijing Office)</div>
+      <p class="intro">中美双证律师，具有多年红圈律所涉外团队工作经验。核心执业领域为跨境投资并购、私募股权基金业务，兼具商事诉讼仲裁、跨境合规服务能力，深耕能源、医药医疗、文化娱乐、智能制造等行业。</p>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <div class="num">100+</div>
+          <div class="label">跨境交易 Cross-border Deals</div>
+        </div>
+        <div class="hero-stat">
+          <div class="num">60+</div>
+          <div class="label">合规项目 Compliance Projects</div>
+        </div>
+        <div class="hero-stat">
+          <div class="num">30+</div>
+          <div class="label">诉讼仲裁 Litigation & Arbitration</div>
+        </div>
+      </div>
+      <div class="hero-buttons">
+        <a href="#matters" class="btn btn-primary">查看代表案例 View Matters</a>
+        <a href="#contact" class="btn btn-outline">联系我 Contact Me</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-badge">
+        <div class="icon"><i class="fas fa-scale-balanced"></i></div>
+        <div class="text">中国 · 美国<br><span class="small">双证执业 Dual Licensed</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== About ===== -->
+<section id="about">
+  <div class="container">
+    <div class="section-header">
+      <div class="label">About</div>
+      <h2>律师简介<span class="en">Profile</span></h2>
+      <div class="divider"></div>
+    </div>
+    <div class="about-content">
+      <div class="about-text">
+        <p class="lead">乔律师为中美双证律师，具有多年红圈律所涉外团队工作经验，为客户提供全流程、一体化的跨境法律解决方案。</p>
+        <p>Ms. Qiao is licensed to practice law in both China and the United States, with many years of experience in the international practice team of a Red Circle law firm. She specializes in cross-border investment and M&A, and private equity funds, with expertise in commercial litigation, arbitration, and cross-border compliance.</p>
+        <p>曾为众多世界500强企业、央企国企、头部基金机构、大型民企等提供法律服务，累计处理超过100宗复杂的跨境交易，涵盖跨境投资并购、绿地投资、外商来华投资与并购重组、基金管理人登记及基金（含QFLP基金）备案、VC/PE投融资（含股权重组、红筹架构搭建与拆除）等交易。</p>
+        <div class="about-highlights">
+          <div class="highlight-item"><i class="fas fa-globe"></i><span>中美双证执业 Dual License (CN & US)</span></div>
+          <div class="highlight-item"><i class="fas fa-building-columns"></i><span>红圈律所经验 Red Circle Experience</span></div>
+          <div class="highlight-item"><i class="fas fa-handshake"></i><span>100+ 跨境交易 Cross-border Deals</span></div>
+          <div class="highlight-item"><i class="fas fa-shield-halved"></i><span>高级企业合规师 Senior Compliance Officer</span></div>
+          <div class="highlight-item"><i class="fas fa-industry"></i><span>能源/医药/文娱/智造 Deep Industry Focus</span></div>
+          <div class="highlight-item"><i class="fas fa-graduation-cap"></i><span>中国政法大学法学硕士 CUPL LL.M.</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Practice Areas ===== -->
+<section id="practice">
+  <div class="container">
+    <div class="section-header">
+      <div class="label">Practice Areas</div>
+      <h2>执业领域<span class="en">Core Practice Areas</span></h2>
+      <div class="divider"></div>
+    </div>
+    <div class="practice-grid">
+      <div class="practice-card">
+        <div class="icon"><i class="fas fa-arrows-rotate"></i></div>
+        <h3>跨境投资并购<span class="en">Cross-border M&A</span></h3>
+        <ul>
+          <li>跨境股权/资产收购</li>
+          <li>绿地投资与外商来华投资</li>
+          <li>VIE架构搭建与红筹拆除</li>
+          <li>CFIUS审查应对</li>
+          <li>ODI备案与跨境架构设计</li>
+        </ul>
+      </div>
+      <div class="practice-card">
+        <div class="icon"><i class="fas fa-coins"></i></div>
+        <h3>私募股权基金<span class="en">Private Equity Funds</span></h3>
+        <ul>
+          <li>基金管理人登记与基金备案</li>
+          <li>QFLP基金设立</li>
+          <li>VC/PE投融资</li>
+          <li>股权重组与退出</li>
+          <li>SPAC上市架构</li>
+        </ul>
+      </div>
+      <div class="practice-card">
+        <div class="icon"><i class="fas fa-gavel"></i></div>
+        <h3>商事诉讼仲裁<span class="en">Commercial Litigation & Arbitration</span></h3>
+        <ul>
+          <li>商事合同纠纷</li>
+          <li>公司股权争议</li>
+          <li>跨境争议解决</li>
+          <li>投资争议处理</li>
+        </ul>
+      </div>
+      <div class="practice-card">
+        <div class="icon"><i class="fas fa-shield-halved"></i></div>
+        <h3>跨境合规服务<span class="en">Cross-border Compliance</span></h3>
+        <ul>
+          <li>数据隐私与数据安全合规</li>
+          <li>反腐败与反商业贿赂（FCPA）</li>
+          <li>出口管制与贸易制裁</li>
+          <li>世界银行制裁制度应对</li>
+          <li>企业合规体系建设</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Experience ===== -->
+<section id="experience">
+  <div class="container">
+    <div class="section-header">
+      <div class="label">Experience</div>
+      <h2>工作经历<span class="en">Professional Experience</span></h2>
+      <div class="divider"></div>
+    </div>
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="dot"></div>
+        <div class="date">2025.01 – 至今 Present</div>
+        <h3>上海申浩（北京）律师事务所<span class="en">Sunhold Law Firm (Beijing Office)</span></h3>
+        <div class="role">合伙人 · 公司与并购专委会委员 / Partner, Member of Corporate & M&A Committee</div>
+      </div>
+      <div class="timeline-item">
+        <div class="dot"></div>
+        <div class="date">2024.07 – 2025.01</div>
+        <h3>北京清律律师事务所<span class="en">TsingLaw Partners (Beijing Office)</span></h3>
+        <div class="role">合伙人 / Partner</div>
+      </div>
+      <div class="timeline-item">
+        <div class="dot"></div>
+        <div class="date">2017.09 – 2024.06</div>
+        <h3>北京市环球律师事务所<span class="en">Global Law Office</span></h3>
+        <div class="role">资深顾问律师 / Senior Of-counsel</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Representative Matters ===== -->
+<section id="matters">
+  <div class="container">
+    <div class="section-header">
+      <div class="label">Representative Matters</div>
+      <h2>代表案例<span class="en">Selected Transactions</span></h2>
+      <div class="divider"></div>
+    </div>
+    <div class="matter-tabs">
+      <button class="matter-tab active" data-tab="ma">跨境投资并购 M&A</button>
+      <button class="matter-tab" data-tab="fund">基金与投融资 Funds</button>
+      <button class="matter-tab" data-tab="jv">合资公司 JV</button>
+      <button class="matter-tab" data-tab="trade">国际贸易 Trade</button>
+      <button class="matter-tab" data-tab="compliance">涉外合规 Compliance</button>
+    </div>
+
+    <!-- Cross-border M&A -->
+    <div class="matter-panel active" id="panel-ma">
+      <div class="matter-item">
+        <span class="tag">A股上市公司</span>
+        <div class="zh">为某A股上市公司跨境收购国内头部财经资讯集团项目提供全流程法律服务，包括对标的旗下30余家子公司开展法律尽职调查、设计交易架构、起草及谈判百余份中英文收购协议及配套文件、推动交易交割等。</div>
+        <div class="en">Full-process legal counsel for an A-share listed company's cross-border acquisition of a leading financial information group, including legal due diligence on 30+ subsidiaries.</div>
+      </div>
+      <div class="matter-item">
+        <span class="tag">天津医药集团</span>
+        <div class="zh">为天津医药集团收购美国纳斯达克上市医药公司生物医药资产、法国放射性肿瘤治疗技术高科技制药公司股权项目提供全流程法律服务，含CFIUS审查应对、跨境法律尽职调查（与法国律所合作）、交易文件起草谈判及交割等。</div>
+        <div class="en">Full-process legal services for Tianjin Pharmaceutical Group's acquisition of biomedicine assets from a U.S. NASDAQ-listed pharma company and equity in a French high-tech pharma company, including CFIUS review response.</div>
+      </div>
+      <div class="matter-item">
+        <span class="tag">纳通医疗</span>
+        <div class="zh">代表纳通医疗完成多个核心项目：ODI股权投资美国知名医疗器械生产企业、与德国/韩国/英国企业设立JV及license-in合作，服务涵盖中英/韩文谈判、交易文件起草、法律尽职调查等。</div>
+        <div class="en">Represented Naton Medical in multiple core projects including ODI equity investment in a U.S. medical device manufacturer, JV establishment with German and South Korean enterprises, and license-in cooperation with a British company.</div>
+      </div>
+      <div class="matter-item">
+        <span class="tag">杭州锦江集团</span>
+        <div class="zh">代表杭州锦江集团，就其拟收购非洲一家矿产公司控股权项目，提供法律尽职调查、中英文交易文件起草谈判及交易交割等法律服务。</div>
+        <div class="en">Represented Hangzhou Jinjiang Group in its proposed acquisition of a controlling stake in an African mining company.</div>
+      </div>
+      <div class="matter-item">
+        <span class="tag">阿里文娱</span>
+        <div class="zh">代表阿里旗下某娱乐公司，就其分别收购北京两家文娱公司提供法律尽职调查、交易架构设计及交易文件起草、谈判及交易交割等法律服务。</div>
+        <div class="en">Represented an Alibaba-affiliated entertainment company in the acquisition of two Beijing cultural and entertainment companies.</div>
+      </div>
+      <div class="matter-item">
+        <span class="tag">博纳影业</span>
+        <div class="zh">代表博纳影业，就其收购某影视公司股权项目提供法律服务。</div>
+        <div class="en">Represented Bona Film Group in the acquisition of equity in a film and television company.</div>
+      </div>
+      <div class="matter-item">
+        <span class="tag">VIE架构</span>
+        <div class="zh">为成都某医美企业搭建VIE架构并完成从新氧的境外美元融资提供专项法律服务。</div>
+        <div class="en">Provided special legal services for a Chengdu medical aesthetics enterprise in VIE structure establishment and overseas US dollar financing from SoYoung.</div>
+      </div>
+      <div class="matter-item">
+        <span class="tag">央企合资</span>
+        <div class="zh">代表国内一家大型央企，就其与瑞典知名跨国企业在中国设立中外合资企业从事燃料电池研发及生产等事宜，提供法律服务。</div>
+        <div class="en">Represented a large central enterprise in establishing a Sino-foreign JV with a Swedish multinational for fuel cell R&D and production in China.</div>
+      </div>
+      <div class="matter-item">
+        <span class="tag">新能源</span>
+        <div class="zh">代表深圳某新能源运维企业提供全流程跨境法律服务，为其搭建跨境股权架构、办理ODI备案手续，起草增资协议等核心交易文件，并提供股权激励专项支持。</div>
+        <div class="en">Full-process cross-border legal counsel for a Shenzhen new energy enterprise, including cross-border equity structure, ODI filing, capital increase agreements, and equity incentive plans.</div>
+      </div>
+      <div class="matter-item">
+        <span class="tag">百慕大跨境收购</span>
+        <div class="zh">代表国内A股上市公司，就其通过百慕大公司间接跨境收购国内某知名财经媒体项目，提供中英文谈判及交易文件起草等全程法律服务。</div>
+        <div class="en">Represented an A-share listed company in cross-border acquisition of a well-known financial media through a Bermuda company.</div>
+      </div>
+    </div>
+
+    <!-- Funds -->
+    <div class="matter-panel" id="panel-fund">
+      <div class="matter-item">
+        <span class="tag">中石油 · QFLP</span>
+        <div class="zh">为中石油集团与多家知名跨国油气公司在海南三亚设立QFLP基金及基金管理人项目提供全程法律服务，包括基金管理人股权架构确定、基金架构设计、AMAC登记备案、中英文基金合伙协议起草谈判及定稿交割等。</div>
+        <div class="en">Advised CNPC and multinational oil and gas companies on establishing a QFLP Fund and its manager in Sanya, Hainan, including AMAC registration/filing and bilingual partnership agreements.</div>
+      </div>
+      <div class="matter-item">
+        <span class="tag">红杉资本</span>
+        <div class="zh">为红杉资本投资国内头部原创音乐制作公司项目提供法律服务，包括解决前序国资股东退出未进场交易问题、设计美股上市跨境交易架构、起草交易文件等。</div>
+        <div class="en">Legal services for Sequoia Capital's investment in a leading domestic music production company, addressing state-owned shareholder exit and designing a U.S. listing cross-border structure.</div>
+      </div>
+      <div class="matter-item">
+        <span class="tag">百家云 · SPAC</span>
+        <div class="zh">为深圳厚德基金跨境投资AI视频技术服务商百家云项目提供法律服务，助力百家云搭建红筹架构并通过SPAC方式在纳斯达克间接上市。</div>
+        <div class="en">Advised Shenzhen Houde Fund on cross-border investment in Baijiayun, supporting the company in establishing a red chip structure and achieving indirect NASDAQ listing via SPAC.</div>
+      </div>
+      <div class="matter-item">
+        <span class="tag">厚德前海基金</span>
+        <div class="zh">为深圳市厚德前海基金管理有限公司（管理基金规模合计约300亿元）提供常年法律服务，覆盖项目股权投资、影视剧份额投资、已投项目退出及相关争议解决等。</div>
+        <div class="en">General legal services for Shenzhen Houde Qianhai Fund Management (total managed assets: ~RMB 30 billion), covering equity investment, film/TV share investment, and exit/dispute resolution.</div>
+      </div>
+      <div class="matter-item">
+        <span class="tag">万像文化</span>
+        <div class="zh">代表国内知名"二次元"虚拟艺人企业万像文化，就其从海纳华基金（SIG）、尚高资本（Siguler Guff）、保时捷等知名投资机构获得数千万元人民币融资事宜，提供法律服务。</div>
+        <div class="en">Represented Wanxiang Culture in obtaining tens of millions RMB in financing from SIG, Siguler Guff, and Porsche.</div>
+      </div>
+      <div class="matter-item">
+        <span class="tag">邓亚萍基金 · 中油气候基金</span>
+        <div class="zh">为邓亚萍体育产业投资基金、中油气候投资基金等多家专业基金的文化体育、CCUS及节能减排等领域股权投资项目提供常年及专项法律服务。</div>
+        <div class="en">Legal services for equity investments by Deng Yaping Sports Industry Fund and CNPC Climate Investment Fund in culture, sports, CCUS, and energy conservation sectors.</div>
+      </div>
+      <div class="matter-item">
+        <span class="tag">AI初创</span>
+        <div class="zh">代表AI初创企业，就其从百度、西湖科创投等知名投资机构获融资事宜提供法律服务。</div>
+        <div class="en">Represented an AI startup in obtaining financing from Baidu and West Lake Sci-Tech Investment.</div>
+      </div>
+      <div class="matter-item">
+        <span class="tag">Web3.0</span>
+        <div class="zh">代表多家Web3.0初创公司，就其境外股权/币权融资事宜提供法律服务。</div>
+        <div class="en">Represented multiple Web3.0 startups in overseas equity/token rights financing.</div>
+      </div>
+      <div class="matter-item">
+        <span class="tag">天津医药基金</span>
+        <div class="zh">代表天津医药集团，就其设立医药投资基金事宜，提供法律服务。</div>
+        <div class="en">Represented Tianjin Pharmaceutical Group in the establishment of a medical investment fund.</div>
+      </div>
+      <div class="matter-item">
+        <span class="tag">文心优品基金</span>
+        <div class="zh">为北京文化中心建设发展基金及其管理的北京文心优品投资基金等多支文化类基金，就项目股权投资、影视剧份额投资及相关争议解决等事宜，提供常年及项目法律服务。</div>
+        <div class="en">Legal services for Beijing Cultural Center Construction Fund and Wenxin Youpin Investment Fund, covering equity investment, film/TV share investment, and dispute resolution.</div>
+      </div>
+    </div>
+
+    <!-- JV -->
+    <div class="matter-panel" id="panel-jv">
+      <div class="matter-item">
+        <span class="tag">龙源技术</span>
+        <div class="zh">为国资上市公司龙源技术与多家企业设立合资公司开展农林畜牧固废资源化利用、地热能开发、智能装备研发等项目，提供法律尽职调查、交易文件起草及谈判等法律服务。</div>
+        <div class="en">Advised Longyuan Technology (state-owned listed company) on establishing JVs for agricultural waste recycling, geothermal development, and intelligent equipment R&D.</div>
+      </div>
+      <div class="matter-item">
+        <span class="tag">阿里文娱</span>
+        <div class="zh">为阿里旗下某文娱公司与知名音乐制作人、词曲创作人设立合资公司开展艺人孵化、音乐制作及演出业务，提供全流程法律服务。</div>
+        <div class="en">Full-process legal services for an Alibaba-affiliated entertainment company to establish a JV with renowned music producers and songwriters.</div>
+      </div>
+      <div class="matter-item">
+        <span class="tag">中以外资合资</span>
+        <div class="zh">为中国某珠宝生产企业与以色列知名珠宝设计品牌在华设立合资公司项目提供法律服务。</div>
+        <div class="en">Advised a Chinese jewelry manufacturer on establishing a Sino-foreign JV with a leading Israeli jewelry design brand.</div>
+      </div>
+      <div class="matter-item">
+        <span class="tag">中加合资</span>
+        <div class="zh">为加拿大某大型投资企业与美国知名商业地产开发企业在海南设立中外合资企业开展商业地产开发项目提供法律服务。</div>
+        <div class="en">Advised a Canadian investment firm and a U.S. commercial real estate developer on establishing a Sino-foreign JV in Hainan.</div>
+      </div>
+    </div>
+
+    <!-- International Trade -->
+    <div class="matter-panel" id="panel-trade">
+      <div class="matter-item">
+        <span class="tag">蒙牛 × 环球影城/迪士尼</span>
+        <div class="zh">代表蒙牛集团，就其分别与美国Universal Studio和Disney的合作事宜提供法律服务，包括与Universal Studio就向"北京环球影城主题乐园"独家供应Co-branded饮品的IP授权及战略合作谈判、起草法律文件，以及与Disney就向"上海迪士尼主题乐园"独家供应Co-branded乳制品提供法律服务。</div>
+        <div class="en">Represented Mengniu Group in cooperation with U.S. Universal Studio and Disney, including IP authorization and strategic cooperation for exclusive supply of Co-branded products to Beijing Universal Studios and Shanghai Disneyland.</div>
+      </div>
+      <div class="matter-item">
+        <span class="tag">茅台集团</span>
+        <div class="zh">代表茅台集团，就其拟开拓北美市场、向北美地区销售白酒产品等事项提供法律服务，包括协助客户聘请美国及加拿大律师对白酒产品市场准入、产品成分要求及广告标签等问题进行法律调研并出具法律分析备忘录。</div>
+        <div class="en">Represented Moutai Group in its expansion into the North American market, including retaining U.S. and Canadian lawyers for legal research on market access, composition requirements, and advertising labeling.</div>
+      </div>
+      <div class="matter-item">
+        <span class="tag">加拿大三五集团</span>
+        <div class="zh">代表加拿大三五集团（Triple Five Group），就其在中国东南沿海某地区投资海上风电项目及建设商业综合体项目提供全程法律服务，包括与中国政府及相关国企间合作协议的谈判、起草及签订等。</div>
+        <div class="en">Represented Canada Triple Five Group in offshore wind power and commercial complex projects in China, including cooperation agreements with Chinese government and SOEs.</div>
+      </div>
+      <div class="matter-item">
+        <span class="tag">俄罗斯原油/LNG</span>
+        <div class="zh">代表舟山某石油化工商贸公司，就其从俄罗斯进口原油及LNG项目，协助其与俄罗斯合作方进行多轮中英文沟通谈判及起草审核中英文国际采购合同等交易文件。</div>
+        <div class="en">Represented a Zhoushan petrochemical trading company in crude oil and LNG import from Russia, including bilingual negotiations and international purchase contracts.</div>
+      </div>
+      <div class="matter-item">
+        <span class="tag">好未来</span>
+        <div class="zh">代表好未来（TAL Education Group），就其与美国、英国等境外知名图书公司就版权合作及相关授权许可事宜，提供法律服务。</div>
+        <div class="en">Represented TAL Education Group in copyright cooperation and authorization matters with well-known overseas book companies in the U.S. and U.K.</div>
+      </div>
+      <div class="matter-item">
+        <span class="tag">非洲电站运维</span>
+        <div class="zh">代表山东安装及其关联公司，为其向非洲某电站提供运维服务提供全流程跨境法律服务，包括设计专属交易架构、审核运维服务合同及设备采购合同等核心文件。</div>
+        <div class="en">Full-process cross-border legal counsel for Shandong Installation's O&M service to a power station in Africa, including transaction structure design and contract review.</div>
+      </div>
+      <div class="matter-item">
+        <span class="tag">XVESSEL品牌</span>
+        <div class="zh">为北京艾夫邑乐商贸有限公司（国内知名潮款鞋"XVESSEL"品牌持有主体），提供品牌代言、明星艺人合作及投融资等相关法律服务。</div>
+        <div class="en">Legal services for XVESSEL brand holder including brand endorsement, celebrity cooperation, and investment and financing.</div>
+      </div>
+    </div>
+
+    <!-- Compliance -->
+    <div class="matter-panel" id="panel-compliance">
+      <div class="matter-item">
+        <span class="tag">数据隐私</span>
+        <div class="zh">为日本NTT DATA、Expedia、Egencia、Shire、AECOM等多家国际知名企业审核、修订隐私政策、数据合规制度等文件，协助国际涂料生产商起草跨境数据转移协议，为跨国车企、制药企业、咨询公司解决渗透测试、员工数据流监控、VPN使用等数据合规相关问题。</div>
+        <div class="en">Reviewed privacy policies and data compliance systems for NTT DATA, Expedia, Egencia, Shire, and AECOM. Drafted cross-border data transfer agreements and addressed data compliance issues for multinational companies.</div>
+      </div>
+      <div class="matter-item">
+        <span class="tag">反腐败 · FCPA</span>
+        <div class="zh">为多家大型央企（涉及军工、油气、海外投资等领域）制定境外反腐败合规指引、提供FCPA法律风险咨询、解决国际合作中的反腐败合规问题；为国际知名制药企业、多元化制造公司、韩国车企在华关联企业开展合规风险评估、修订反腐败政策、提供全维度合规法律服务。</div>
+        <div class="en">Developed overseas anti-corruption compliance guidelines, provided FCPA legal risk advice for central enterprises, and conducted compliance risk assessments for international pharmaceutical and manufacturing companies.</div>
+      </div>
+      <div class="matter-item">
+        <span class="tag">军工央企合规指引</span>
+        <div class="zh">为一家大型军工央企（在中东和非洲等海外有投资和工程项目）制定《境外合规经营——反腐败指引》。</div>
+        <div class="en">Developed "Overseas Compliant Operation - Anti-Corruption Guidelines" for a large military central enterprise with investments in the Middle East and Africa.</div>
+      </div>
+      <div class="matter-item">
+        <span class="tag">世界银行制裁</span>
+        <div class="zh">为一家大型央企（在美国等海外有投资）就世界银行反腐败制裁制度项下的法律风险，提供法律咨询服务。</div>
+        <div class="en">Provided legal consulting on World Bank anti-corruption sanctions regime risks for a central SOE with overseas investments.</div>
+      </div>
+      <div class="matter-item">
+        <span class="tag">出口管制</span>
+        <div class="zh">就天津某医药公司收购美国某医药公司的干细胞、生物材料、化学制品等项目，就可能涉及的美国出口管制风险及许可证要求等事项，代客户聘请美国律所出具法律分析意见和应对方案。</div>
+        <div class="en">For a Tianjin pharma company's acquisition of stem cells and biological materials from a U.S. company, hired a U.S. law firm to analyze U.S. export control risks and license requirements.</div>
+      </div>
+      <div class="matter-item">
+        <span class="tag">智能头盔出口</span>
+        <div class="zh">代表深圳某智能头盔制造企业，就其智能头盔等产品销往欧美市场涉及的出口管制风险分析、海关申报、销售合同的起草及审核、IP侵权风险应对等事项提供法律服务。</div>
+        <div class="en">Represented a Shenzhen intelligent helmet manufacturer on export control risk analysis, customs declaration, and IP infringement risk response for European and American markets.</div>
+      </div>
+      <div class="matter-item">
+        <span class="tag">香港融达 · 贸易合规</span>
+        <div class="zh">代表香港融达国际贸易有限公司，就其与境内外合作方开展的国际货物买卖交易涉及的出口管制与贸易制裁、反洗钱、反腐败等贸易合规问题，协助谈判磋商、起草审阅独家销售合同、国际货物买卖合同、代理与佣金支付合同等法律文件。</div>
+        <div class="en">Represented Hong Kong Rongda International Trade in trade compliance issues including export control, sanctions, anti-money laundering, and anti-corruption, drafting and reviewing international sales contracts.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Qualifications & Education ===== -->
+<section id="qualifications">
+  <div class="container">
+    <div class="section-header">
+      <div class="label">Credentials</div>
+      <h2>专业资格与教育<span class="en">Qualifications & Education</span></h2>
+      <div class="divider"></div>
+    </div>
+    <div class="qual-grid">
+      <div class="qual-card">
+        <div class="icon"><i class="fas fa-scale-balanced"></i></div>
+        <div class="info">
+          <h4>中国执业律师</h4>
+          <p>Licensed Attorney, PRC</p>
+        </div>
+      </div>
+      <div class="qual-card">
+        <div class="icon"><i class="fas fa-gavel"></i></div>
+        <div class="info">
+          <h4>美国加州执业律师</h4>
+          <p>Member, State Bar of California (U.S.)</p>
+        </div>
+      </div>
+      <div class="qual-card">
+        <div class="icon"><i class="fas fa-chart-line"></i></div>
+        <div class="info">
+          <h4>中国证券投资基金从业资格</h4>
+          <p>Securities Investment Fund Practitioner (China)</p>
+        </div>
+      </div>
+      <div class="qual-card">
+        <div class="icon"><i class="fas fa-shield-halved"></i></div>
+        <div class="info">
+          <h4>高级企业合规师</h4>
+          <p>Senior Enterprise Compliance Officer</p>
+        </div>
+      </div>
+      <div class="qual-card">
+        <div class="icon"><i class="fas fa-users"></i></div>
+        <div class="info">
+          <h4>首都律协涉外人才库后备人才</h4>
+          <p>Reserve Talent, Beijing Lawyers Assoc. Foreign-related Pool</p>
+        </div>
+      </div>
+      <div class="qual-card">
+        <div class="icon"><i class="fas fa-handshake"></i></div>
+        <div class="info">
+          <h4>澳大利亚北京商会法律顾问</h4>
+          <p>Legal Counsel, Australia Beijing Chamber of Commerce</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Education -->
+    <div class="education-section">
+      <div class="education-card">
+        <h4>中国政法大学 · 国际法学院 · 法学硕士</h4>
+        <p>China University of Political Science and Law (CUPL) — Master of Laws (LL.M.), International Law</p>
+      </div>
+    </div>
+
+    <!-- Publications -->
+    <div class="pub-section">
+      <div class="section-header" style="margin-bottom: 1.5rem; margin-top: 2rem;">
+        <div class="label">Publications</div>
+        <h2 style="font-size: 1.6rem;">专业著述<span class="en">Professional Publications</span></h2>
+      </div>
+      <div class="pub-item">
+        <i class="fas fa-book"></i>
+        <div class="text">
+          威科先行《企业合同管理全流程体系与风险防范》实务指南作者之一
+          <span class="en">Co-author of Enterprise Contract Management: Full-Process System & Risk Prevention, Wolters Kluwer China</span>
+        </div>
+      </div>
+      <div class="pub-item">
+        <i class="fab fa-weixin"></i>
+        <div class="text">
+          主理个人微信公众号《律海澜阁》并撰写数十篇实务文章
+          <span class="en">Manages personal WeChat Official Account "Lvhai Lange" with dozens of practical professional articles</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Contact ===== -->
+<section id="contact">
+  <div class="container">
+    <div class="contact-wrap">
+      <div class="contact-info">
+        <h2>联系乔律师<span class="en">Get in Touch</span></h2>
+        <p>如您有跨境投资并购、私募股权基金、商事争议解决或跨境合规方面的法律需求，欢迎随时联系。</p>
+        <div class="contact-items">
+          <div class="contact-item">
+            <div class="icon"><i class="fas fa-phone"></i></div>
+            <div class="detail">
+              <div class="label">电话 Tel</div>
+              <div class="value">(86) 158-1048-1785</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="icon"><i class="fas fa-envelope"></i></div>
+            <div class="detail">
+              <div class="label">邮箱 Email</div>
+              <div class="value"><a href="mailto:qiaoguowen@sunhold.com.cn">qiaoguowen@sunhold.com.cn</a></div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="icon"><i class="fas fa-building"></i></div>
+            <div class="detail">
+              <div class="label">律所 Firm</div>
+              <div class="value">上海申浩（北京）律师事务所<br>Sunhold Law Firm (Beijing Office)</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="contact-cta">
+        <h3>预约咨询</h3>
+        <p>Schedule a Consultation</p>
+        <a href="mailto:qiaoguowen@sunhold.com.cn" class="btn btn-primary">发送邮件 Email Me</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Footer ===== -->
+<footer>
+  <div class="container">
+    <p>&copy; 2026 乔国文律师 Guowen Qiao, Partner Attorney. All Rights Reserved.<br>
+    上海申浩（北京）律师事务所 Sunhold Law Firm (Beijing Office)</p>
+  </div>
+</footer>
+
+<script>
+// Matter tabs
+document.querySelectorAll('.matter-tab').forEach(tab => {
+  tab.addEventListener('click', () => {
+    document.querySelectorAll('.matter-tab').forEach(t => t.classList.remove('active'));
+    document.querySelectorAll('.matter-panel').forEach(p => p.classList.remove('active'));
+    tab.classList.add('active');
+    document.getElementById('panel-' + tab.dataset.tab).classList.add('active');
+  });
+});
+
+// Scroll fade-up animation
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) entry.target.classList.add('visible');
+  });
+}, { threshold: 0.1 });
+
+document.querySelectorAll('.practice-card, .timeline-item, .qual-card, .matter-item, .highlight-item, .pub-item').forEach(el => {
+  el.classList.add('fade-up');
+  observer.observe(el);
+});
+
+// Close mobile menu on click
+document.querySelectorAll('#navMenu a').forEach(link => {
+  link.addEventListener('click', () => {
+    document.getElementById('navMenu').classList.remove('active');
+  });
+});
+
+// Nav background on scroll
+window.addEventListener('scroll', () => {
+  const nav = document.querySelector('nav');
+  if (window.scrollY > 50) {
+    nav.style.background = 'rgba(18, 26, 38, 0.98)';
+  } else {
+    nav.style.background = 'rgba(26, 35, 50, 0.95)';
+  }
+});
+</script>
+</body>
+</html>
